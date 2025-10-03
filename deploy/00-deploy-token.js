@@ -1,5 +1,6 @@
 const { network } = require("hardhat");
 const { verify } = require("../utils/verify");
+
 const { ethers } = require("ethers");
 module.exports = async ({ getNamedAccounts, deployments }) => {
   const { deploy, log } = deployments;
